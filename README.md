@@ -1,41 +1,78 @@
-# Website
+# Crypto Wiki - 专业加密知识库
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+欢迎来到Crypto Wiki，这是一个专业的区块链和加密货币知识学习平台，致力于为用户提供全面、系统的加密知识。
 
-## Installation
+## 🌟 项目特色
 
-```bash
-yarn
-```
+### 系统性学习路径
+- **区块链基础**：从基础概念到核心技术
+- **加密货币**：深入理解主流数字货币
+- **DeFi协议**：探索去中心化金融生态系统
+- **智能合约**：学习区块链应用开发
 
-## Local Development
+### 实践导向内容
+- **代码示例**：每个技术概念都配有实际代码
+- **操作指南**：详细的步骤说明和最佳实践
+- **案例分析**：真实项目的深度解析
 
-```bash
-yarn start
-```
+### 持续更新维护
+- **最新技术**：跟踪区块链领域最新发展
+- **社区驱动**：欢迎社区成员贡献内容
+- **质量保证**：专业团队审核内容准确性
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+## 📚 内容分类
 
-## Build
+### 🔗 区块链基础
+- 区块链基础概念
+- 共识机制详解
+- 密码学基础
 
-```bash
-yarn build
-```
+### 💰 加密货币
+- 比特币白皮书解读
+- 以太坊基础
+- 其他主流加密货币
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+### 🏦 DeFi协议
+- 去中心化交易所（DEX）
+- 借贷协议
+- 稳定币机制
 
-## Deployment
+### 🔧 开发资源
+- 智能合约开发
+- Web3应用构建
+- 安全最佳实践
 
-Using SSH:
+## 🚀 快速开始
 
-```bash
-USE_SSH=true yarn deploy
-```
+1. **新手入门**：从[区块链基础概念](./docs/blockchain-basics/blockchain-fundamentals)开始学习
+2. **技术深入**：阅读[比特币白皮书解读](./docs/cryptocurrency-guide/bitcoin-whitepaper)
+3. **实践应用**：探索[去中心化交易所](./docs/defi-protocols/decentralized-exchanges)
 
-Not using SSH:
+## 🤝 贡献指南
 
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
+我们欢迎各种形式的贡献：
 
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+- **内容改进**：修正错误或补充信息
+- **新增主题**：添加新的知识点
+- **代码示例**：提供实用的代码片段
+- **翻译工作**：帮助将内容翻译成其他语言
+
+请访问我们的[GitHub仓库](https://github.com/silentxx/crypto-wiki)了解更多信息。
+
+## 📄 许可证
+
+本项目采用 MIT 许可证 - 详情请查看 [LICENSE](LICENSE) 文件。
+
+## ⚠️ 免责声明
+
+本知识库提供的所有信息仅供参考和教育目的，不构成投资建议。加密货币投资存在高风险，请在做出任何投资决策前进行充分的研究和风险评估。
+
+## 📞 联系方式
+
+- **GitHub Issues**：[报告问题或提出建议](https://github.com/silentxx/crypto-wiki/issues)
+- **讨论区**：[参与技术讨论](https://github.com/silentxx/crypto-wiki/discussions)
+- **邮件**：crypto.wiki@silentxx.com
+
+---
+
+**开始您的区块链学习之旅吧！** 🎯

@@ -1,0 +1,8 @@
+{
+  "label": "DeFi协议",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "去中心化金融协议介绍，包括DEX、借贷、稳定币等DeFi核心协议的原理和应用"
+  }
+}

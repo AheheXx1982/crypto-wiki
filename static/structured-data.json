@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Crypto Wiki - 专业加密知识库",
+  "alternateName": "Crypto Wiki",
+  "url": "https://crypto.silentxx.com",
+  "description": "Crypto Wiki 是专业的区块链和加密货币知识学习平台，提供全面的加密知识、技术教程和最佳实践指南。",
+  "keywords": ["区块链", "加密货币", "比特币", "以太坊", "DeFi", "智能合约", "Web3", "加密知识库"],
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Crypto Wiki Team",
+    "url": "https://crypto.silentxx.com"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "区块链基础",
+        "description": "区块链技术基础知识，包括工作原理、共识机制、加密算法等核心概念"
+      },
+      {
+        "@type": "ListItem", 
+        "position": 2,
+        "name": "加密货币",
+        "description": "主流加密货币介绍，包括比特币、以太坊等数字货币的技术原理和应用场景"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "DeFi协议",
+        "description": "去中心化金融协议介绍，包括DEX、借贷、稳定币等DeFi核心协议的原理和应用"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "智能合约",
+        "description": "智能合约开发指南，包括Solidity编程、合约部署、安全最佳实践等开发相关内容"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Web3开发",
+        "description": "Web3应用开发指南，包括前端集成、钱包连接、IPFS使用等去中心化应用开发内容"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "安全指南",
+        "description": "区块链安全最佳实践，包括智能合约安全、钱包保护、常见攻击防护等安全相关内容"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "label": "智能合约",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "智能合约开发指南，包括Solidity编程、合约部署、安全最佳实践等开发相关内容"
+  }
+}

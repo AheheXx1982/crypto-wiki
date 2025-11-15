@@ -1,0 +1,8 @@
+{
+  "label": "加密货币",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "主流加密货币介绍，包括比特币、以太坊等数字货币的技术原理和应用场景"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "label": "Web3开发",
+  "position": 6,
+  "link": {
+    "type": "generated-index",
+    "description": "Web3应用开发指南，包括前端集成、钱包连接、IPFS使用等去中心化应用开发内容"
+  }
+}

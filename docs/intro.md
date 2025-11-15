@@ -2,46 +2,107 @@
 sidebar_position: 1
 ---
 
-# Tutorial Intro
+# 欢迎来到加密知识库
 
-Let's discover **Docusaurus in less than 5 minutes**.
+Crypto Wiki 是一个专业的加密知识学习平台，致力于为用户提供全面、系统的区块链和加密货币知识。无论你是初学者还是专业人士，都可以在这里找到有价值的学习资源。
 
-## Getting Started
+## 🚀 快速开始
 
-Get started by **creating a new site**.
+### 如果你是新手...
+建议从以下主题开始学习：
 
-Or **try Docusaurus immediately** with **[docusaurus.new](https://docusaurus.new)**.
+- [区块链基础概念](./blockchain-basics/blockchain-fundamentals) - 了解区块链的基本原理和特征
+- [共识机制详解](./blockchain-basics/consensus-mechanisms) - 深入理解PoW、PoS等共识算法
+- [密码学基础](./blockchain-basics/cryptography-fundamentals) - 掌握哈希函数、数字签名等核心技术
 
-### What you'll need
+### 如果你有一定基础...
+可以探索更高级的主题：
 
-- [Node.js](https://nodejs.org/en/download/) version 20.0 or above:
-  - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
+- [比特币白皮书解读](./cryptocurrency-guide/bitcoin-whitepaper) - 深入理解比特币的技术原理
+- [以太坊基础](./cryptocurrency-guide/ethereum-basics) - 学习智能合约和DApp开发
+- [去中心化交易所](./defi-protocols/decentralized-exchanges) - 了解DeFi生态系统的核心组件
 
-## Generate a new site
+## 📚 内容分类
 
-Generate a new Docusaurus site using the **classic template**.
+### 🔗 区块链基础
+- **区块链基础概念** - 区块链的定义、特征和应用
+- **共识机制详解** - PoW、PoS、DPoS等算法深度分析
+- **密码学基础** - 哈希函数、数字签名、零知识证明
 
-The classic template will automatically be added to your project after you run the command:
+### 💰 加密货币
+- **比特币白皮书解读** - 中本聪开创性论文的全面解析
+- **以太坊基础** - 智能合约平台的技术架构
 
-```bash
-npm init docusaurus@latest my-website classic
-```
+### 🏦 DeFi协议
+- **去中心化交易所** - AMM、订单簿、聚合器的工作原理
 
-You can type this command into Command Prompt, Powershell, Terminal, or any other integrated terminal of your code editor.
+## 🎯 学习路径
 
-The command also installs all necessary dependencies you need to run Docusaurus.
+### 阶段一：基础概念（1-2周）
+1. 理解区块链的基本概念和特征
+2. 学习主要的共识机制
+3. 掌握密码学基础知识
 
-## Start your site
+### 阶段二：技术深入（2-4周）
+1. 深入研究比特币的技术实现
+2. 学习以太坊的智能合约开发
+3. 了解DeFi协议的工作原理
 
-Run the development server:
+### 阶段三：实践应用（持续）
+1. 参与实际的区块链项目
+2. 关注行业最新发展
+3. 贡献开源社区
 
-```bash
-cd my-website
-npm run start
-```
+## 🔧 开发资源
 
-The `cd` command changes the directory you're working with. In order to work with your newly created Docusaurus site, you'll need to navigate the terminal there.
+### 常用工具
+- **MetaMask** - 浏览器钱包插件
+- **Remix IDE** - 在线智能合约开发环境
+- **Hardhat** - 以太坊开发框架
+- **Ethers.js** - 以太坊JavaScript库
 
-The `npm run start` command builds your website locally and serves it through a development server, ready for you to view at http://localhost:3000/.
+### 学习平台
+- **CryptoZombies** - 学习Solidity的互动课程
+- **OpenZeppelin** - 安全合约库
+- **Ethereum Studio** - 以太坊官方开发环境
 
-Open `docs/intro.md` (this page) and edit some lines: the site **reloads automatically** and displays your changes.
+## 🌟 特色功能
+
+### 系统性学习
+我们的内容按照逻辑顺序组织，从基础概念到高级应用，帮助您建立完整的知识体系。
+
+### 实践导向
+每个主题都包含实际的代码示例和操作指南，让您能够动手实践所学知识。
+
+### 持续更新
+区块链技术发展迅速，我们会持续更新内容，确保信息的时效性和准确性。
+
+### 社区驱动
+欢迎社区成员贡献内容，共同完善这个知识库。
+
+## 🤝 如何贡献
+
+我们欢迎各种形式的贡献：
+
+- **内容改进** - 修正错误或补充信息
+- **新增主题** - 添加新的知识点
+- **代码示例** - 提供实用的代码片段
+- **翻译工作** - 帮助将内容翻译成其他语言
+
+请访问我们的 [GitHub仓库](https://github.com/silentxx/crypto-wiki) 了解更多贡献指南。
+
+## 📞 联系我们
+
+- **GitHub Issues** - 报告问题或提出建议
+- **讨论区** - 参与技术讨论
+- **邮件** - crypto.wiki@silentxx.com
+
+## 📖 免责声明
+
+本知识库提供的所有信息仅供参考和教育目的，不构成投资建议。加密货币投资存在高风险，请在做出任何投资决策前进行充分的研究和风险评估。
+
+---
+
+**开始您的区块链学习之旅吧！** 🚀
+
+选择一个主题开始深入学习，或者使用搜索功能找到您感兴趣的内容。

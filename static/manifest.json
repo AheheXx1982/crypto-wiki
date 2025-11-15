@@ -1,0 +1,28 @@
+{
+  "name": "Crypto Wiki - 专业加密知识库",
+  "short_name": "Crypto Wiki",
+  "description": "专业的区块链和加密货币知识学习平台",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "img/crypto-favicon.ico",
+      "sizes": "32x32",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "img/crypto-logo.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "img/crypto-logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["education", "technology", "finance"],
+  "lang": "zh-CN"
+}

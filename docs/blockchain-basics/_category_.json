@@ -1,0 +1,8 @@
+{
+  "label": "区块链基础",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "区块链技术基础知识，包括工作原理、共识机制、加密算法等核心概念"
+  }
+}

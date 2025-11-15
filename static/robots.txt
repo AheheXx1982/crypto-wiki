@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# 允许搜索引擎抓取所有内容
+Disallow:
+
+# 站点地图
+Sitemap: https://crypto.silentxx.com/sitemap.xml
+
+# 针对特定搜索引擎的优化
+User-agent: Googlebot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+# 禁止抓取某些文件类型
+Disallow: /*.pdf$
+Disallow: /*.doc$
+Disallow: /*.xls$
