@@ -24,9 +24,24 @@ function HomepageHeader() {
             🚀 开始学习加密知识
           </Link>
           <Link
-            className="button button--outline button--primary button--lg margin-left--md"
-            to="/docs/blockchain-basics/blockchain-fundamentals">
-            区块链基础
+            className="button button--outline button--secondary button--lg"
+            to="/markdown-page"
+            style={{marginLeft: '1rem'}}>
+            📊 实用指南
+          </Link>
+        </div>
+        <div className={styles.quickLinks}>
+          <Link to="/markdown-page#exchanges" className={styles.quickLink}>
+            💱 交易所
+          </Link>
+          <Link to="/markdown-page#coins" className={styles.quickLink}>
+            🪙 币种百科
+          </Link>
+          <Link to="/markdown-page#strategies" className={styles.quickLink}>
+            ⚙️ 玩法策略
+          </Link>
+          <Link to="/markdown-page#safety" className={styles.quickLink}>
+            🔒 安全风控
           </Link>
         </div>
       </div>

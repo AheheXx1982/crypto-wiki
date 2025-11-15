@@ -17,34 +17,39 @@ const sidebars: SidebarsConfig = {
   cryptoSidebar: [
     {
       type: 'category',
-      label: '🏠 首页',
+      label: '🏠 总览',
       items: ['intro'],
       collapsed: false,
     },
     {
       type: 'category',
-      label: '🔗 区块链基础',
+      label: '📈 交易与平台',
       items: [
-        'blockchain-basics/blockchain-fundamentals',
-        'blockchain-basics/consensus-mechanisms',
-        'blockchain-basics/cryptography-fundamentals',
+        {type: 'link', label: '主流交易所', href: '/markdown-page#exchanges'},
       ],
       collapsed: false,
     },
     {
       type: 'category',
-      label: '💰 加密货币',
+      label: '💰 币种百科',
       items: [
-        'cryptocurrency-guide/bitcoin-whitepaper',
-        'cryptocurrency-guide/ethereum-basics',
+        {type: 'link', label: '主流币种', href: '/markdown-page#coins'},
       ],
       collapsed: false,
     },
     {
       type: 'category',
-      label: '🏦 DeFi协议',
+      label: '⚙️ 玩法策略',
       items: [
-        'defi-protocols/decentralized-exchanges',
+        {type: 'link', label: '常用玩法与策略', href: '/markdown-page#strategies'},
+      ],
+      collapsed: false,
+    },
+    {
+      type: 'category',
+      label: '🔒 安全风控',
+      items: [
+        {type: 'link', label: '风险与安全提示', href: '/markdown-page#safety'},
       ],
       collapsed: false,
     },

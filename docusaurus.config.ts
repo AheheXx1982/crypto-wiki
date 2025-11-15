@@ -101,31 +101,22 @@ const config: Config = {
         src: 'img/crypto-logo.svg',
       },
       items: [
+        {to: '/', label: '首页', position: 'left'},
+        {to: '/docs/intro', label: '加密知识', position: 'left'},
         {
-          type: 'docSidebar',
-          sidebarId: 'cryptoSidebar',
+          label: '知识指南',
           position: 'left',
-          label: '加密知识',
+          items: [
+            {to: '/markdown-page', label: '总览'},
+            {to: '/markdown-page#exchanges', label: '交易所'},
+            {to: '/markdown-page#coins', label: '币种百科'},
+            {to: '/markdown-page#strategies', label: '玩法策略'},
+            {to: '/markdown-page#safety', label: '安全风控'},
+          ],
         },
         {
-          to: '/docs/blockchain-basics/blockchain-fundamentals',
-          label: '区块链基础',
-          position: 'left'
-        },
-        {
-          to: '/docs/cryptocurrency-guide/bitcoin-whitepaper',
-          label: '加密货币',
-          position: 'left'
-        },
-        {
-          to: '/docs/defi-protocols/decentralized-exchanges',
-          label: 'DeFi协议',
-          position: 'left'
-        },
-        {to: '/blog', label: '博客', position: 'left'},
-        {
-          href: 'https://github.com/AheheXx1982/crypto-wiki',
-          label: 'GitHub',
+          href: 'https://silentxx.com',
+          label: 'SilentXx',
           position: 'right',
         },
       ],
@@ -137,16 +128,20 @@ const config: Config = {
           title: '加密知识',
           items: [
             {
-              label: '区块链基础',
-              to: '/docs/blockchain-basics/blockchain-fundamentals',
+              label: '交易所',
+              to: '/markdown-page#exchanges',
             },
             {
-              label: '加密货币',
-              to: '/docs/cryptocurrency-guide/bitcoin-whitepaper',
+              label: '币种百科',
+              to: '/markdown-page#coins',
             },
             {
-              label: 'DeFi协议',
-              to: '/docs/defi-protocols/decentralized-exchanges',
+              label: '玩法策略',
+              to: '/markdown-page#strategies',
+            },
+            {
+              label: '安全风控',
+              to: '/markdown-page#safety',
             },
           ],
         },
